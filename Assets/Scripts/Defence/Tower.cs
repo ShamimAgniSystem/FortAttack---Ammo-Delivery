@@ -46,7 +46,6 @@ public class Tower : MonoBehaviour
         HandleAmmoRefill();
         if (currentTarget == null || !currentTarget.isAlive)
         {
-            //When no target or target is dead or out of LOS, find a new target
             FindNearestEnemy();
             return;
         }
@@ -101,10 +100,7 @@ public class Tower : MonoBehaviour
     {
         if(currentTarget && currentTarget.isAlive)
             return;
-
-
         Collider[] hits = Physics.OverlapSphere(transform.position, attackRange, enemyLayer);
-
         Enemy nearestEnemy = null;
         float closestDistance = Mathf.Infinity;
 
@@ -124,9 +120,6 @@ public class Tower : MonoBehaviour
 
         currentTarget = nearestEnemy;
     }
-
-
-    //Has Line of Sight to target
     public bool HasLOS(Enemy enemy)
     {
         if (!enemy || !enemy.isAlive)
@@ -135,11 +128,8 @@ public class Tower : MonoBehaviour
         Vector3 direction = (enemy.transform.position - transform.position).normalized;
         if (Physics.Raycast(transform.position, direction, out RaycastHit hit, attackRange))
         {
-            // Check if the hit object is the current target
             return hit.transform && hit.transform == enemy.transform;
         }
-
-        // No valid target hit
         return false;
     }
 

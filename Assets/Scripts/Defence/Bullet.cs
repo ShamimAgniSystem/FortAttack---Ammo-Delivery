@@ -16,7 +16,7 @@ public class Bullet : MonoBehaviour
     private void Awake()
     {
         rb = GetComponent<Rigidbody>();
-        Shoot();
+        //Shoot();
     }
 
     public void Shoot()

@@ -178,7 +178,7 @@ PrefabInstance:
     - target: {fileID: 1595969889546942702, guid: b3d22c566a40cfe45bfc575a822257f4, type: 3}
       propertyPath: m_Controller
       value: 
-      objectReference: {fileID: 9100000, guid: bca762a7e31e241c3bf58a28b7001fd4, type: 2}
+      objectReference: {fileID: 9100000, guid: 1ff5e6a1393b30e46a5e3da7a31f8f7a, type: 2}
     - target: {fileID: 5346491433526078825, guid: b3d22c566a40cfe45bfc575a822257f4, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
@@ -283,7 +283,6 @@ MonoBehaviour:
     m_Bits: 512
   castDistance: 5
   fort: {fileID: 0}
-  destroyVFX: {fileID: 4371574358465749826, guid: a4e76a0f922f92041afcc2d890f6a4cc, type: 3}
 --- !u!1001 &4869090261727025189
 PrefabInstance:
   m_ObjectHideFlags: 0
