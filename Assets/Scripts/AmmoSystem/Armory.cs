@@ -1,7 +1,6 @@
 using System;
 using UnityEngine;
 
-[DisallowMultipleComponent]
 public class Armory : MonoBehaviour
 {
     [SerializeField]
